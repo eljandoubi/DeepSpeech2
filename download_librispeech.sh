@@ -31,4 +31,4 @@ for FILE in "${FILES[@]}"; do
     rm "$FILE"
 done
 
-echo "✅ All datasets downloaded and extracted into $OUTDIR"
+echo "All datasets downloaded and extracted into $OUTDIR"
